@@ -1,4 +1,4 @@
-Situar aquí enlace a la página principal
+[Página Inicial](https://github.com/nievescanas/2020-2021-LTAW-Practicas/wiki)
 
 ## Documentación
 
