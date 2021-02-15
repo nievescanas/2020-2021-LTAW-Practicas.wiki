@@ -8,6 +8,11 @@
        * django, 
        * electron...
 
+## **Información técnica del equipo**
+* SO: 
+* Hardware:
+* Periféricos:
+
 ## **Contenidos**
 
 * [Práctica 0](https://github.com/nievescanas/2020-2021-LTAW-Practicas/wiki/Home/_edit#pr%C3%A1ctica-0): Herramientas: Github, VSCode, wiki y Markdown
@@ -24,9 +29,15 @@
 ## **Práctica 4**
 ## **Práctica 5**
 
-Por hacer:
+## **Enlaces**
 
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+
+## **Autor**
+* [Nieves Canas Martín](https://github.com/nievescanas) :)
+
+## **Licencia**
+
+
+
+
+
