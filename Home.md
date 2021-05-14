@@ -1,3 +1,6 @@
+
+![](https://github.com/nievescanas/2020-2021-LTAW-Practicas/blob/main/P0/image3740.png?raw=true)
+
 ## **Información**
 
 * **Grado:** Ingeniería en Sistemas Audiovisuales y Multimedia
